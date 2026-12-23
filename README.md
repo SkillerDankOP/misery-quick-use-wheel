@@ -1,4 +1,4 @@
-![](media/banner-ab255e7a65.png)
+![](media/banner-e490d14cd5.png)
 ![](media/badges-en-ec1c57158c.png)
 
 Eat, drink or patch yourself up without digging through your bags: hold a key, flick the mouse toward what you need and let go.
@@ -32,6 +32,7 @@ Eat, drink or patch yourself up without digging through your bags: hold a key, f
 - [Dev Tools: Inspector, Lua Console and Teleport for Modders](https://steamcommunity.com/sharedfiles/filedetails/?id=3853765158)
 - [Survival Tuning: Needs Drain, Stack Size and Weapon Sway Sliders](https://steamcommunity.com/sharedfiles/filedetails/?id=3853765196)
 - [Zone Director: Distress Signals, Hunting Packs, Storm Fronts and Guarded Stashes](https://steamcommunity.com/sharedfiles/filedetails/?id=3853765212)
+- [Ambience: Horror Sounds for Night, Storms, Bunkers and Emissions](https://steamcommunity.com/sharedfiles/filedetails/?id=3861469394)
 
 ## Source and issues
 [github.com/SkillerDankOP/misery-quick-use-wheel](https://github.com/SkillerDankOP/misery-quick-use-wheel)
